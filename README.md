@@ -1,4 +1,4 @@
-**Sadaf Sarbazi**
+**Sadaf Sarbazi**<br>
 Data analyst · M.S. Business Analytics (LMU) · M.Env.Sc. (U of T)  
 
 **Projects**
