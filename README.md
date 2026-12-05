@@ -1,4 +1,4 @@
-**Try the live apps**
+**A quick look at my projects** (click to try the live apps)
 - [Master Data Audit](https://sadaf-master-data-audit.streamlit.app): finds errors in 51K product records
 - [Hot 100 Breakout Radar](https://hot100-breakout-radar.streamlit.app): predicts which new songs will hit the top 10
 - [Ask My Resume](https://ask-my-resume-sadaf.streamlit.app): AI chatbot that answers questions about my background
